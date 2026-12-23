@@ -1,0 +1,8 @@
+# Private preview configuration: block search indexing until public launch is authorized.
+User-agent: *
+Disallow: /
+
+# Production template (activate ONLY after authorized deployment on the final public domain):
+# User-agent: *
+# Allow: /
+# Sitemap: https://YOUR-PUBLIC-DOMAIN/sitemap.xml
